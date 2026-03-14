@@ -1,0 +1,69 @@
+# --- Dependencias ---
+node_modules/
+jspm_packages/
+
+# --- Compilación y Salida ---
+dist/
+build/
+out/
+.parcel-cache/
+.cache/
+.next/
+.serverless/
+
+# --- Logs ---
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# --- Entorno y Secretos ---
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+
+# --- IDEs / Editores ---
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# --- Sistema Operativo ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- TypeScript ---
+*.tsbuildinfo
+
+# --- Tests ---
+coverage/
+.nyc_output/
+
+# --- Entornos Virtuales de Python ---
+venv/
+.venv/
+env/
+.env/
+bin/
+lib/
+include/
+*.pyc
+__pycache__/
+
+# --- Model Context Protocol (MCP) ---
+mcp/
+
+# --- Assets (Opcional) ---
+# Si planeas subir assets pesados a un CDN, podrías ignorar la carpeta local de assets crudos
+# raw_assets/

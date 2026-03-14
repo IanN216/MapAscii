@@ -1,0 +1,47 @@
+{
+  "mcpServers": {
+    "MapAscii-Auditor": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--project",
+        "/home/ian/Documents/projectJS/ascii-map-rendering-system",
+        "--with",
+        "fastmcp",
+        "fastmcp",
+        "run",
+        "/home/ian/Documents/projectJS/ascii-map-rendering-system/mcp/auditor_server.py"
+      ]
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/home/ian/Documents/projectJS/generador-mapa-ascii-seguro"
+      ]
+    },
+    "sequential-thinking": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-sequential-thinking"
+      ]
+    },
+    "context7": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp"
+      ]
+    },
+    "docgen": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "project-mcp"
+      ]
+    }
+
+  }
+}
